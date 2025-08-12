@@ -1,0 +1,14 @@
+/* Tambahkan gaya agar <select> memiliki border-radius dan tampilan seragam dengan input lainnya */
+.form-control.rounded-select {
+  border-radius: 25px; /* Membuat rounded */
+  padding: 10px 15px; /* Padding agar tampilan lebih baik */
+  background-color: #fff; /* Warna latar belakang putih */
+  border: 1px solid #ced4da; /* Border serupa dengan input lainnya */
+}
+
+/* Untuk memperbaiki tampilan opsi yang dipilih */
+.form-control.rounded-select:focus {
+  border-color: #80bdff;
+  outline: 0;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
